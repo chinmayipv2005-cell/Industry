@@ -1,0 +1,103 @@
+/* SECTION */
+.vision-section {
+  padding: 60px 0;
+  background: #0f1b3d;
+  opacity: 0;
+  transform: translateY(80px);
+  transition: all 1s ease;
+  border-radius: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vision-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vision-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* LEFT IMAGE */
+.vision-left {
+  flex: 1;
+  overflow: hidden;
+}
+
+.vision-left img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* IMAGE HOVER ZOOM */
+.vision-left:hover img {
+  transform: scale(1.05);
+}
+
+/* RIGHT CONTENT */
+.vision-right {
+  flex: 1;
+  color: white;
+}
+
+.vision-small-title {
+  color: #ff4d4d;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.vision-main-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.vision-description {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* POINTS */
+.vision-points {
+  display: flex;
+  gap: 30px;
+}
+
+.vision-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+/* HOVER EFFECT */
+.vision-box:hover {
+  opacity: 1;
+  background-color: #162759;
+  transform: translateY(-3px);
+}
+
+.vision-box.active {
+  opacity: 1;
+}
+
+.vision-box span {
+  font-size: 22px;
+}

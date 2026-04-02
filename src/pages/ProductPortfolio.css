@@ -1,0 +1,159 @@
+.portfolio {
+  padding: 80px 10%;
+  background: #f8f9fa;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* ===== TABS ===== */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.tabs button {
+  padding: 12px 20px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.tabs button:hover {
+  background: #b30000;
+  color: white;
+}
+
+.tabs button.active {
+  background: #b30000;
+  color: white;
+}
+
+/* ===== PRODUCT GRID ===== */
+.product-grid {
+  display: grid;
+  gap: 25px;
+}
+
+/* ===== CARD ===== */
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== TITLE ===== */
+.product-title {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: #ffffff;
+  font-weight: 600;
+}
+
+.product-title span {
+  font-size: 22px;
+  font-weight: bold;
+  color: #b30000;
+}
+
+/* ===== DETAILS ===== */
+.product-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 30px;
+  background: #fafafa;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.product-text {
+  flex: 1;
+  color: #444;
+  line-height: 1.6;
+}
+
+.product-image-wrapper {
+  flex: 1;
+  text-align: right;
+}
+
+.product-image-wrapper img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 10px;
+}
+/* ===== TOP BANNER ===== */
+.product-banner {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.product-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-overlay h1 {
+  color: white;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .product-details {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-image-wrapper {
+    text-align: center;
+  }
+}

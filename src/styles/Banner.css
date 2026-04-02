@@ -1,0 +1,111 @@
+/* Remove default margin and set font */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Banner Container */
+.banner {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+/* Each Slide */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+/* Active Slide */
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Banner Content */
+.banner-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+  animation: fadeText 1.5s ease;
+}
+
+/* Text */
+.banner-content h1 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+/* Buttons Container */
+.banner-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: white;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: linear-gradient(to right, #0A1F44, #1F3C73);
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* Secondary Button */
+.btn-secondary {
+  background: transparent;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: black;
+}
+
+/* Fade Animation */
+@keyframes fadeText {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner-content h1 {
+    font-size: 24px;
+  }
+
+  .banner-buttons {
+    flex-direction: column;
+  }
+}

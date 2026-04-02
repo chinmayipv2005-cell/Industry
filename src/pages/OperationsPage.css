@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.operations-page {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+}
+
+/* ===== Banner ===== */
+.operations-banner {
+  position: relative;
+  height: 400px;
+}
+
+.operations-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(5, 5, 5, 0.4));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-overlay h1 {
+  color: white;
+  font-size: 50px;
+  letter-spacing: 3px;
+}
+
+/* ===== Counter Section ===== */
+.counter-section {
+  display: flex;
+  justify-content: space-around;
+  padding: 70px 10%;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.counter-box h2 {
+  font-size: 40px;
+  color: #facc15;
+}
+
+/* ===== Cards Section ===== */
+.cards-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 100px 10%;
+}
+
+/* ===== Operation Card ===== */
+.operation-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+}
+
+.operation-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 30px;
+}
+
+.card-content h2 {
+  color: #1e293b;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.card-content h2::after {
+  content: "";
+  width: 50px;
+  height: 4px;
+  background: #facc15;
+  display: block;
+  margin-top: 8px;
+}
+
+.card-content h3 {
+  font-weight: 400;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== Hover Effect ===== */
+.operation-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 60px rgba(250,204,21,0.3);
+}
+
+/* ===== Fade Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}

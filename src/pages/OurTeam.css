@@ -1,0 +1,91 @@
+.team-section {
+  padding: 80px 0;
+  background: #f5f7fa;
+  text-align: center;
+}
+
+.team-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADING */
+.team-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.team-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 60px;
+  font-weight: 400;
+}
+
+/* CARDS GRID */
+.team-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.team-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ROUND IMAGE */
+.team-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* NAME */
+.team-card h4 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+/* DESIGNATION */
+.team-card p {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 18px;
+  color: #444;
+  cursor: pointer;
+}
+
+.social-icons svg {
+  transition: 0.3s ease;
+}
+
+.social-icons svg:hover {
+  color: #ff4d4d;
+  transform: translateY(-3px);
+}
+
+/* HOVER FADE EFFECT */
+.team-card:hover {
+  background: #0f1b3d;
+  color: white;
+  transform: translateY(-8px);
+}
+
+.team-card:hover p {
+  color: #ddd;
+}

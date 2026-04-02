@@ -1,0 +1,114 @@
+/* ===== SECTION ===== */
+.about-section {
+  padding: 80px 10%;
+  background: #ffffff;
+
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.about-section.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== CONTAINER ===== */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ===== LEFT SIDE ===== */
+.about-left {
+  flex: 1;
+}
+
+.about-small-title {
+  color: #ff6600;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.about-main-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Bullet Points */
+.about-bullets div {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.icon {
+  color: #ff6600;
+  margin-right: 8px;
+}
+
+/* ===== RIGHT SIDE ===== */
+.about-right {
+  flex: 1;
+  display: flex;
+  gap: 30px;
+}
+
+/* ===== CARDS ===== */
+.about-card {
+  flex: 1;
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.about-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.about-card h4 {
+  margin-bottom: 10px;
+}
+
+.about-btn {
+  padding: 8px 18px;
+  border: none;
+  background: #ff6600;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.about-btn:hover {
+  background: #e65c00;
+}
+
+/* Hover Animation */
+.about-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-right {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+

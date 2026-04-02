@@ -1,0 +1,81 @@
+.cert-section {
+  padding: 80px 0;
+  background: #ffffff;
+  color: #000;
+  text-align: center;
+}
+
+.cert-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cert-title {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.cert-subtitle {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #444;
+}
+
+/* TABS */
+.cert-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.cert-tabs button {
+  padding: 12px 25px;
+  border: none;
+  background: #e74c3c;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cert-tabs button:hover {
+  background: #000;
+}
+
+.cert-tabs .active {
+  background: #e74c3c;
+}
+
+/* CONTENT AREA */
+.cert-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+/* LEFT BADGE */
+.cert-left img {
+  width: 200px;
+}
+
+/* RIGHT TEXT */
+.cert-right {
+  max-width: 600px;
+}
+
+.cert-right h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.cert-right p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+}

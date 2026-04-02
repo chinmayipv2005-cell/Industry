@@ -1,0 +1,106 @@
+.why-section {
+  padding: 100px 0;
+  background: #ffffff;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+.why-container {
+  width: 85%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* FADE ANIMATION BASE */
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* LEFT SIDE */
+.small-title {
+  color: #ff5722;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.why-left h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.sub-text {
+  color: #252b61;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.why-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.why-icon {
+  font-size: 40px;
+  color: #ff5722;
+  margin-right: 20px;
+  margin-top: 5px;
+}
+
+.why-item h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.why-item p {
+  font-size: 14px;
+  color: #02074e;
+  line-height: 1.6;
+}
+
+/* RIGHT IMAGE */
+.why-right img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+/* ✨ FLOATING ANIMATION */
+@keyframes floatImage {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .why-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .why-item {
+    justify-content: center;
+  }
+}
